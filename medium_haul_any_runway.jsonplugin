@@ -1,0 +1,11 @@
+// Id: medium_haul_any_runway
+// Name: Medium Haul (Any Runway)
+// Weight: 23
+// Pair: medium_haul holds the other 133 of the original weight 156, hard runways only.
+{
+    "passengerCountMinimum": 1,
+    "passengerCountMaximum": 6,
+    "minimumDistance": 800,
+    "maximumDistance": 2200,
+    "passengerClass": ["economy", "business", "first"]
+}

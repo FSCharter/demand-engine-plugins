@@ -1,10 +1,13 @@
 // Id: short_haul
 // Name: Short Haul
-// Weight: 205
+// Weight: 174
+// Pair: short_haul_any_runway holds the other 31 of the original weight 205, with no runway filter.
 {
     "passengerCountMinimum": 1,
     "passengerCountMaximum": 6,
     "minimumDistance": 270,
     "maximumDistance": 800,
-    "passengerClass": ["economy", "business", "first"]
+    "passengerClass": ["economy", "business", "first"],
+    "originMinimumHardRunways": 1,
+    "destinationMinimumHardRunways": 1
 }

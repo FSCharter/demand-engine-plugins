@@ -1,10 +1,13 @@
 // Id: medium_haul
 // Name: Medium Haul
-// Weight: 156
+// Weight: 133
+// Pair: medium_haul_any_runway holds the other 23 of the original weight 156, with no runway filter.
 {
     "passengerCountMinimum": 1,
     "passengerCountMaximum": 6,
     "minimumDistance": 800,
     "maximumDistance": 2200,
-    "passengerClass": ["economy", "business", "first"]
+    "passengerClass": ["economy", "business", "first"],
+    "originMinimumHardRunways": 1,
+    "destinationMinimumHardRunways": 1
 }

@@ -1,0 +1,10 @@
+// Id: long_haul_any_runway
+// Name: Long Haul (Any Runway)
+// Weight: 51
+// Pair: long_haul holds the other 289 of the original weight 340, hard runways only.
+{
+    "passengerCountMinimum": 1,
+    "passengerCountMaximum": 6,
+    "minimumDistance": 2200,
+    "passengerClass": ["economy", "business", "first"]
+}
