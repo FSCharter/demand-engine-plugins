@@ -1,0 +1,11 @@
+// Id: short_haul_any_runway
+// Name: Short Haul (Any Runway)
+// Weight: 31
+// Pair: short_haul holds the other 174 of the original weight 205, hard runways only.
+{
+    "passengerCountMinimum": 1,
+    "passengerCountMaximum": 6,
+    "minimumDistance": 270,
+    "maximumDistance": 800,
+    "passengerClass": ["economy", "business", "first"]
+}

@@ -1,10 +1,13 @@
 // Id: regional_connector
 // Name: Regional Connector
-// Weight: 89
+// Weight: 76
+// Pair: regional_connector_any_runway holds the other 13 of the original weight 89, with no runway filter.
 {
     "passengerCountMinimum": 2,
     "passengerCountMaximum": 8,
     "minimumDistance": 100,
     "maximumDistance": 600,
-    "passengerClass": ["economy", "business"]
+    "passengerClass": ["economy", "business"],
+    "originMinimumHardRunways": 1,
+    "destinationMinimumHardRunways": 1
 }

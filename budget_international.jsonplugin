@@ -1,11 +1,14 @@
 // Id: budget_international
 // Name: Budget International
-// Weight: 74
+// Weight: 63
+// Pair: budget_international_any_runway holds the other 11 of the original weight 74, with no runway filter.
 {
     "passengerCountMinimum": 4,
     "passengerCountMaximum": 12,
     "minimumDistance": 800,
     "maximumDistance": 3000,
     "passengerClass": ["economy", "business"],
-    "sameCountry": false
+    "sameCountry": false,
+    "originMinimumHardRunways": 1,
+    "destinationMinimumHardRunways": 1
 }

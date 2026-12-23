@@ -1,0 +1,12 @@
+// Id: domestic_trunk_any_runway
+// Name: Domestic Trunk Routes (Any Runway)
+// Weight: 11
+// Pair: domestic_trunk holds the other 60 of the original weight 71, hard runways only.
+{
+    "passengerCountMinimum": 3,
+    "passengerCountMaximum": 10,
+    "minimumDistance": 400,
+    "maximumDistance": 1500,
+    "passengerClass": ["economy", "business"],
+    "sameCountry": true
+}
